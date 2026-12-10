@@ -1,9 +1,4 @@
 # 👋 Hi, I’m Sheryar Khan
-
-- 🌱 I’m currently learning Rust, ...
-- 💞️ I’m looking to collaborate on Projects...
-- Connect, Learn, and Grow Together
-
 <h2 align="center">How to reach me?</h2>
 
 <p align="center">
@@ -21,13 +16,13 @@
 ## Technologies I have experience with 🧑‍💻
 
 ### Languages
-[![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,ts,dart,rust,bash,java&perline=9)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,rust&perline=9)](https://skillicons.dev)
 
 ### Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,arduino,regex,stackoverflow&perline=9)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,linux&perline=9)](https://skillicons.dev)
 
 ### Frontend
-[![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,mui,react,nextjs,flutter&perline=9)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,flutter&perline=9)](https://skillicons.dev)
 
 ### Backend & Databases
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,postgres,mysql,mongodb,oracle&perline=9)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb&perline=9)](https://skillicons.dev)
