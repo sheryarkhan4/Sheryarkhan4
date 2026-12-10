@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I’m Sheryar Khan
 
-<!--
-**sheryarkhan4/Sheryarkhan4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 I’m currently learning Rust, ...
+- 💞️ I’m looking to collaborate on Projects...
+- Connect, Learn, and Grow Together
 
-Here are some ideas to get you started:
+<h2 align="center">How to reach me?</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:youremail@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+  </a>
+  <a href="https://github.com/YOUR-USERNAME">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
+
+## Technologies I have experience with 🧑‍💻
+
+### Languages
+[![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,ts,dart,rust,bash,java&perline=9)](https://skillicons.dev)
+
+### Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,linux,arduino,regex,stackoverflow&perline=9)](https://skillicons.dev)
+
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,mui,react,nextjs,flutter&perline=9)](https://skillicons.dev)
+
+### Backend & Databases
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,django,postgres,mysql,mongodb,oracle&perline=9)](https://skillicons.dev)
