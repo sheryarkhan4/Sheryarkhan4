@@ -17,10 +17,10 @@
 [![Languages](https://skillicons.dev/icons?i=c,cpp,py,js,rust&perline=9)](https://skillicons.dev)
 
 ### Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,docker,linux&perline=9)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,linux&perline=9)](https://skillicons.dev)
 
 ### Frontend
 [![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,flutter&perline=9)](https://skillicons.dev)
 
 ### Backend & Databases
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,mongodb&perline=9)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,mysql,mongodb&perline=9)](https://skillicons.dev)
