@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Sheryar Khan
 <h2 align="center">How to reach me?</h2>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
@@ -11,7 +11,7 @@
   <a href="https://github.com/YOUR-USERNAME">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
   </a>
-</p>
+</p> -->
 
 ## Technologies I have experience with 🧑‍💻
 
